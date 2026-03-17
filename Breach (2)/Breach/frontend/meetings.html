@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>HR Meeting</title>
+</head>
+
+<body>
+
+<h2>HR Meeting Room</h2>
+
+<video id="localVideo" autoplay muted width="300"></video>
+
+<br><br>
+
+<button onclick="startMeeting()">Start Meeting</button>
+<button onclick="stopAndAnalyze()">Stop & Analyze</button>
+
+<h3>Meeting Analysis</h3>
+
+<p><b>Transcript:</b></p>
+<p id="transcript"></p>
+
+<p><b>Sentiment:</b></p>
+<p id="sentiment"></p>
+
+<p><b>Summary:</b></p>
+<p id="summary"></p>
+
+<script src="/static/js/meeting.js"></script>
+<script src="/static/js/recorder.js"></script>
+<script src="/static/js/upload.js"></script>
+
+</body>
+</html>

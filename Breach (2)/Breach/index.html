@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>AI Meeting Analyzer</h2>
+
+<input type="file" id="audioFile">
+<button onclick="upload()">Analyze</button>
+
+<pre id="result"></pre>
+
+<script>
+async function upload(){
+
+let file = document.getElementById("audioFile").files[0]
+
+let formData = new FormData()
+formData.append("audio", file)
+
+let response = await fetch("http://127.0.0.1:8000/analyze-meeting",{
+method:"POST",
+body:formData
+})
+
+let data = await response.json()
+
+document.getElementById("result").innerText =
+JSON.stringify(data,null,2)
+
+}
+</script>
+
+</body>
+</html>
